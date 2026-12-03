@@ -156,7 +156,3 @@ def clear_history():
 
 if __name__ == "__main__":
     app.run(debug=True)
-chart_spam = spam_count
-chart_safe = safe_count
-chart_spam=chart_spam,
-chart_safe=chart_safe,
